@@ -86,7 +86,7 @@ impl Database {
     fn find_user(&self, username: String) -> Option<&User> {
         for u in &self.users {
             if u.username == username {
-                return Some(&u);
+                return Some(u);
             }
         }
         None
